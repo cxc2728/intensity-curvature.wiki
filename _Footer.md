@@ -1,0 +1,3 @@
+What is the point of Intensity-Curvature Image Processing?
+
+The point is to create an high pass filter: The Intensity-Curvature Functional (ICF) (see (b), (c) and (d)) (a) The Magnetic Resonance Image. (b) The ICF of the bivariate cubic model polynomial function. (c) The ICF of the cubic Lagrange model polynomial function. (d) The ICF of the bivariate linear model polynomial function. What is needed in order to create an ICF? A model polynomial function with the property of second order differentiability and at least one non null partial second order derivative of the model polynomial function calculated at the origin of the pixel coordinate system.
